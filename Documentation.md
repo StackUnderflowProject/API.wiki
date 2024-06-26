@@ -56,21 +56,21 @@ There are also admin users, that have the power to modify every aspect of the se
 
 ## Endpoints 🚀
 
-| method | path                                                               | required login | description                                                                                             |
-| ------ | ------------------------------------------------------------------ | -------------- | ------------------------------------------------------------------------------------------------------- |
-| GET    | /footballMatches**/**                                              | []             | returns all of the football matches                                                                     |
-| GET    | /footballMatches**/countBySeason/:season**                         | []             | returns the number of football matches in certain season                                                |
-| GET    | /footballMatches**/filterByLocation/:longitude/:latitude/:radius** | []             | returns football matches that are in radious distance from the point provided by longitude and latitude |
-| GET    | /footballMatches**/filterByDateRange/:startDate/:endDate**         | []             | returns football matches that have its date inbetween start and end date                                |
-| GET    | /footballMatches**/filterBySeasonAndTeam/:season/:team**           | []             | returns football matches that have the specified season and team                                        |
-| GET    | /footballMatches**/filterByTeam/:teamId**                          | []             | returns football matches in which the specified team played in                                          |
-| GET    | /footballMatches**/filterByStadium/:stadium**                      | []             | returns football matches, that were on the specified stadium                                            |
-| GET    | /footballMatches**/filterBySeason/:season**                        | []             | returns football matches that were played in specified season                                           |
-| GET    | /footballMatches**/filterByDate/:date**                            | []             | returns football matches that were played on specified date                                             |
-| GET    | /footballMatches**/:id**                                           | []             | returns a football match by specified id                                                                |
-| POST   | /footballMatches**/**                                              | [x]            | creates a new football match                                                                            |
-| PUT    | /footballMatches**/:id**                                           | [x]            | updates a football match with provided information                                                      |
-| DELETE | /footballMatches**/:id**                                           | [x]            | deletes a football match with the specified id                                                          |
+| method | path                                                                        | required login | description                                                                                             |
+| :----: | --------------------------------------------------------------------------- | :------------: | ------------------------------------------------------------------------------------------------------- |
+|  GET   | /footballMatches<code>/</code>                                              |       ✖️       | returns all of the football matches                                                                     |
+|  GET   | /footballMatches<code>/countBySeason/:season</code>                         |       ✖️       | returns the number of football matches in certain season                                                |
+|  GET   | /footballMatches<code>/filterByLocation/:longitude/:latitude/:radius</code> |       ✖️       | returns football matches that are in radious distance from the point provided by longitude and latitude |
+|  GET   | /footballMatches<code>/filterByDateRange/:startDate/:endDate</code>         |       ✖️       | returns football matches that have its date inbetween start and end date                                |
+|  GET   | /footballMatches<code>/filterBySeasonAndTeam/:season/:team</code>           |       ✖️       | returns football matches that have the specified season and team                                        |
+|  GET   | /footballMatches<code>/filterByTeam/:teamId</code>                          |       ✖️       | returns football matches in which the specified team played in                                          |
+|  GET   | /footballMatches<code>/filterByStadium/:stadium</code>                      |       ✖️       | returns football matches, that were on the specified stadium                                            |
+|  GET   | /footballMatches<code>/filterBySeason/:season</code>                        |       ✖️       | returns football matches that were played in specified season                                           |
+|  GET   | /footballMatches<code>/filterByDate/:date</code>                            |       ✖️       | returns football matches that were played on specified date                                             |
+|  GET   | /footballMatches<code>/:id</code>                                           |       ✖️       | returns a football match by specified id                                                                |
+|  POST  | /footballMatches<code>/</code>                                              |       ✔️       | creates a new football match                                                                            |
+|  PUT   | /footballMatches<code>/:id</code>                                           |       ✔️       | updates a football match with provided information                                                      |
+| DELETE | /footballMatches<code>/:id</code>                                           |       ✔️       | deletes a football match with the specified id                                                          |
 
 ---
 
