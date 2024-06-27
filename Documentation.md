@@ -58,21 +58,21 @@ There are also admin users, that have the power to modify every aspect of the se
 
 ### Football matches ⚽
 
-| method | path                                                                        | required login | description                                                                                             |
-| :----: | --------------------------------------------------------------------------- | :------------: | ------------------------------------------------------------------------------------------------------- |
-|  GET   | /footballMatches<code>/</code>                                              |       ✖️       | returns all of the football matches                                                                     |
-|  GET   | /footballMatches<code>/countBySeason/:season</code>                         |       ✖️       | returns the number of football matches in certain season                                                |
-|  GET   | /footballMatches<code>/filterByLocation/:longitude/:latitude/:radius</code> |       ✖️       | returns football matches that are in radious distance from the point provided by longitude and latitude |
-|  GET   | /footballMatches<code>/filterByDateRange/:startDate/:endDate</code>         |       ✖️       | returns football matches that have its date inbetween start and end date                                |
-|  GET   | /footballMatches<code>/filterBySeasonAndTeam/:season/:team</code>           |       ✖️       | returns football matches that have the specified season and team                                        |
-|  GET   | /footballMatches<code>/filterByTeam/:teamId</code>                          |       ✖️       | returns football matches in which the specified team played in                                          |
-|  GET   | /footballMatches<code>/filterByStadium/:stadium</code>                      |       ✖️       | returns football matches, that were on the specified stadium                                            |
-|  GET   | /footballMatches<code>/filterBySeason/:season</code>                        |       ✖️       | returns football matches that were played in specified season                                           |
-|  GET   | /footballMatches<code>/filterByDate/:date</code>                            |       ✖️       | returns football matches that were played on specified date                                             |
-|  GET   | /footballMatches<code>/:id</code>                                           |       ✖️       | returns a football match by specified id                                                                |
-|  POST  | /footballMatches<code>/</code>                                              |       ✔️       | creates a new football match                                                                            |
-|  PUT   | /footballMatches<code>/:id</code>                                           |       ✔️       | updates a football match with provided information                                                      |
-| DELETE | /footballMatches<code>/:id</code>                                           |       ✔️       | deletes a football match with the specified id                                                          |
+| method | path                                                                      | required login | description                                                                                             |
+| :----: | ------------------------------------------------------------------------- | :------------: | ------------------------------------------------------------------------------------------------------- |
+|  GET   | /footballMatch<code>/</code>                                              |       ✖️       | returns all of the football matches                                                                     |
+|  GET   | /footballMatch<code>/countBySeason/:season</code>                         |       ✖️       | returns the number of football matches in certain season                                                |
+|  GET   | /footballMatch<code>/filterByLocation/:longitude/:latitude/:radius</code> |       ✖️       | returns football matches that are in radious distance from the point provided by longitude and latitude |
+|  GET   | /footballMatch<code>/filterByDateRange/:startDate/:endDate</code>         |       ✖️       | returns football matches that have its date inbetween start and end date                                |
+|  GET   | /footballMatch<code>/filterBySeasonAndTeam/:season/:team</code>           |       ✖️       | returns football matches that have the specified season and team                                        |
+|  GET   | /footballMatch<code>/filterByTeam/:teamId</code>                          |       ✖️       | returns football matches in which the specified team played in                                          |
+|  GET   | /footballMatch<code>/filterByStadium/:stadium</code>                      |       ✖️       | returns football matches, that were on the specified stadium                                            |
+|  GET   | /footballMatch<code>/filterBySeason/:season</code>                        |       ✖️       | returns football matches that were played in specified season                                           |
+|  GET   | /footballMatch<code>/filterByDate/:date</code>                            |       ✖️       | returns football matches that were played on specified date                                             |
+|  GET   | /footballMatch<code>/:id</code>                                           |       ✖️       | returns a football match by specified id                                                                |
+|  POST  | /footballMatch<code>/</code>                                              |       ✔️       | creates a new football match                                                                            |
+|  PUT   | /footballMatch<code>/:id</code>                                           |       ✔️       | updates a football match with provided information                                                      |
+| DELETE | /footballMatch<code>/:id</code>                                           |       ✔️       | deletes a football match with the specified id                                                          |
 
 ---
 
@@ -94,31 +94,97 @@ There are also admin users, that have the power to modify every aspect of the se
 
 ### Football standings 🏆
 
-| method | path                                                                | required login | description                                                          |
-| :----: | ------------------------------------------------------------------- | :------------: | -------------------------------------------------------------------- |
-|  GET   | /footballStandings<code>/</code>                                    |       ✖️       | returns all of the football standings through seasons                |
-|  GET   | /footballStandings<code>/filterBySeasonAndTeam/:season/:team</code> |       ✖️       | returns football standings for specified season and team             |
-|  GET   | /footballStandings<code>/filterByTeamName/:teamName</code>          |       ✖️       | returns football standings for a specified team name through seasons |
-|  GET   | /footballStandings<code>/filterByTeam/:team</code>                  |       ✖️       | returns football standings for a specified team id through seasons   |
-|  GET   | /footballStandings<code>/:id</code>                                 |       ✖️       | returns a football standing by specified id                          |
-|  POST  | /footballStandings<code>/</code>                                    |       ✔️       | creates a new football standing match                                |
-|  PUT   | /footballStandings<code>/:id</code>                                 |       ✔️       | updates a football standing with provided information                |
-| DELETE | /footballStandings<code>/:id</code>                                 |       ✔️       | deletes a football standing with the specified id                    |
+| method | path                                                               | required login | description                                                          |
+| :----: | ------------------------------------------------------------------ | :------------: | -------------------------------------------------------------------- |
+|  GET   | /footballStanding<code>/</code>                                    |       ✖️       | returns all of the football standings through seasons                |
+|  GET   | /footballStanding<code>/filterBySeasonAndTeam/:season/:team</code> |       ✖️       | returns football standings for specified season and team             |
+|  GET   | /footballStanding<code>/filterByTeamName/:teamName</code>          |       ✖️       | returns football standings for a specified team name through seasons |
+|  GET   | /footballStanding<code>/filterByTeam/:team</code>                  |       ✖️       | returns football standings for a specified team id through seasons   |
+|  GET   | /footballStanding<code>/:id</code>                                 |       ✖️       | returns a football standing by specified id                          |
+|  POST  | /footballStanding<code>/</code>                                    |       ✔️       | creates a new football standing match                                |
+|  PUT   | /footballStanding<code>/:id</code>                                 |       ✔️       | updates a football standing with provided information                |
+| DELETE | /footballStanding<code>/:id</code>                                 |       ✔️       | deletes a football standing with the specified id                    |
 
 ---
 
 ### Football teams 👕
 
-| method | path                                               | required login | description                                        |
-| :----: | -------------------------------------------------- | :------------: | -------------------------------------------------- |
-|  GET   | /footballTeams<code>/</code>                       |       ✖️       | returns all of the football teams through seasons  |
-|  GET   | /footballTeams<code>/name</code>                   |       ✖️       | returns football teams names                       |
-|  GET   | /footballTeams<code>/name/:season</code>           |       ✖️       | returns football teams names in a specified season |
-|  GET   | /footballTeams<code>/filterBySeason/:season</code> |       ✖️       | returns football teams for a specified specified   |
-|  GET   | /footballTeams<code>/:id</code>                    |       ✖️       | returns a football team by specified id            |
-|  POST  | /footballTeams<code>/</code>                       |       ✔️       | creates a new football team match                  |
-|  PUT   | /footballTeams<code>/:id</code>                    |       ✔️       | updates a football team with provided information  |
-| DELETE | /footballTeams<code>/:id</code>                    |       ✔️       | deletes a football team with the specified id      |
+| method | path                                              | required login | description                                        |
+| :----: | ------------------------------------------------- | :------------: | -------------------------------------------------- |
+|  GET   | /footballTeam<code>/</code>                       |       ✖️       | returns all of the football teams through seasons  |
+|  GET   | /footballTeam<code>/name</code>                   |       ✖️       | returns football teams names                       |
+|  GET   | /footballTeam<code>/name/:season</code>           |       ✖️       | returns football teams names in a specified season |
+|  GET   | /footballTeam<code>/filterBySeason/:season</code> |       ✖️       | returns football teams for a specified specified   |
+|  GET   | /footballTeam<code>/:id</code>                    |       ✖️       | returns a football team by specified id            |
+|  POST  | /footballTeam<code>/</code>                       |       ✔️       | creates a new football team match                  |
+|  PUT   | /footballTeam<code>/:id</code>                    |       ✔️       | updates a football team with provided information  |
+| DELETE | /footballTeam<code>/:id</code>                    |       ✔️       | deletes a football team with the specified id      |
+
+---
+
+### Handball matches 🤾
+
+| method | path                                                                      | required login | description                                                                                             |
+| :----: | ------------------------------------------------------------------------- | :------------: | ------------------------------------------------------------------------------------------------------- |
+|  GET   | /handballMatch<code>/</code>                                              |       ✖️       | returns all of the handball matches                                                                     |
+|  GET   | /handballMatch<code>/countBySeason/:season</code>                         |       ✖️       | returns the number of handball matches in certain season                                                |
+|  GET   | /handballMatch<code>/filterByLocation/:longitude/:latitude/:radius</code> |       ✖️       | returns handball matches that are in radious distance from the point provided by longitude and latitude |
+|  GET   | /handballMatch<code>/filterByDateRange/:startDate/:endDate</code>         |       ✖️       | returns handball matches that have its date inbetween start and end date                                |
+|  GET   | /handballMatch<code>/filterBySeasonAndTeam/:season/:team</code>           |       ✖️       | returns handball matches that have the specified season and team                                        |
+|  GET   | /handballMatch<code>/filterByTeam/:teamId</code>                          |       ✖️       | returns handball matches in which the specified team played in                                          |
+|  GET   | /handballMatch<code>/filterByStadium/:stadium</code>                      |       ✖️       | returns handball matches, that were on the specified stadium                                            |
+|  GET   | /handballMatch<code>/filterBySeason/:season</code>                        |       ✖️       | returns handball matches that were played in specified season                                           |
+|  GET   | /handballMatch<code>/filterByDate/:date</code>                            |       ✖️       | returns handball matches that were played on specified date                                             |
+|  GET   | /handballMatch<code>/:id</code>                                           |       ✖️       | returns a handball match by specified id                                                                |
+|  POST  | /handballMatch<code>/</code>                                              |       ✔️       | creates a new handball match                                                                            |
+|  PUT   | /handballMatch<code>/:id</code>                                           |       ✔️       | updates a handball match with provided information                                                      |
+| DELETE | /handballMatch<code>/:id</code>                                           |       ✔️       | deletes a handball match with the specified id                                                          |
+
+---
+
+### Handball stadiums 🏟️
+
+| method | path                                                                                             | required login | description                                                                                                                                 |
+| :----: | ------------------------------------------------------------------------------------------------ | :------------: | ------------------------------------------------------------------------------------------------------------------------------------------- |
+|  GET   | /handballStadium<code>/</code>                                                                   |       ✖️       | returns all of the handball stadiums                                                                                                        |
+|  GET   | /handballStadium<br><code>/filterBySeasonAndLocation/:season/:longitude/:latitude/:radius</code> |       ✖️       | returns handballs stadiums that are in the specifed season and aswell in radious distance from the point provided by longitude and latitude |
+|  GET   | /handballStadium<code>/filterByLocation/:longitude/:latitude/:radius</code>                      |       ✖️       | returns handballs stadiums that are in radious distance from the point provided by longitude and latitude                                   |
+|  GET   | /handballStadium<code>/filterBySeason/:season</code>                                             |       ✖️       | returns handball stadiums that were being in use for matches in specified season                                                            |
+|  GET   | /handballStadium<code>/getByTeam/:id</code>                                                      |       ✖️       | returns handball stadiums that belongs to specified team                                                                                    |
+|  GET   | /handballStadium<code>/:id</code>                                                                |       ✖️       | returns a handball stadium by specified id                                                                                                  |
+|  POST  | /handballStadium<code>/</code>                                                                   |       ✔️       | creates a new handball stadium match                                                                                                        |
+|  PUT   | /handballStadium<code>/:id</code>                                                                |       ✔️       | updates a handball stadium with provided information                                                                                        |
+| DELETE | /handballStadium<code>/:id</code>                                                                |       ✔️       | deletes a handball stadium with the specified id                                                                                            |
+
+---
+
+### Handball standings 🏆
+
+| method | path                                                               | required login | description                                                          |
+| :----: | ------------------------------------------------------------------ | :------------: | -------------------------------------------------------------------- |
+|  GET   | /handballStanding<code>/</code>                                    |       ✖️       | returns all of the handball standings through seasons                |
+|  GET   | /handballStanding<code>/filterBySeasonAndTeam/:season/:team</code> |       ✖️       | returns handball standings for specified season and team             |
+|  GET   | /handballStanding<code>/filterByTeamName/:teamName</code>          |       ✖️       | returns handball standings for a specified team name through seasons |
+|  GET   | /handballStanding<code>/filterByTeam/:team</code>                  |       ✖️       | returns handball standings for a specified team id through seasons   |
+|  GET   | /handballStanding<code>/:id</code>                                 |       ✖️       | returns a handball standing by specified id                          |
+|  POST  | /handballStanding<code>/</code>                                    |       ✔️       | creates a new handball standing match                                |
+|  PUT   | /handballStanding<code>/:id</code>                                 |       ✔️       | updates a handball standing with provided information                |
+| DELETE | /handballStanding<code>/:id</code>                                 |       ✔️       | deletes a handball standing with the specified id                    |
+
+---
+
+### Handball teams 👕
+
+| method | path                                              | required login | description                                        |
+| :----: | ------------------------------------------------- | :------------: | -------------------------------------------------- |
+|  GET   | /handballTeam<code>/</code>                       |       ✖️       | returns all of the handball teams through seasons  |
+|  GET   | /handballTeam<code>/name</code>                   |       ✖️       | returns handball teams names                       |
+|  GET   | /handballTeam<code>/name/:season</code>           |       ✖️       | returns handball teams names in a specified season |
+|  GET   | /handballTeam<code>/filterBySeason/:season</code> |       ✖️       | returns handball teams for a specified specified   |
+|  GET   | /handballTeam<code>/:id</code>                    |       ✖️       | returns a handball team by specified id            |
+|  POST  | /handballTeam<code>/</code>                       |       ✔️       | creates a new handball team match                  |
+|  PUT   | /handballTeam<code>/:id</code>                    |       ✔️       | updates a handball team with provided information  |
+| DELETE | /handballTeam<code>/:id</code>                    |       ✔️       | deletes a handball team with the specified id      |
 
 ---
 
