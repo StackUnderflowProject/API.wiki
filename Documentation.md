@@ -56,7 +56,7 @@ There are also admin users, that have the power to modify every aspect of the se
 
 ## Endpoints 🚀
 
-### Football matches
+### Football matches ⚽
 
 | method | path                                                                        | required login | description                                                                                             |
 | :----: | --------------------------------------------------------------------------- | :------------: | ------------------------------------------------------------------------------------------------------- |
@@ -74,7 +74,7 @@ There are also admin users, that have the power to modify every aspect of the se
 |  PUT   | /footballMatches<code>/:id</code>                                           |       ✔️       | updates a football match with provided information                                                      |
 | DELETE | /footballMatches<code>/:id</code>                                           |       ✔️       | deletes a football match with the specified id                                                          |
 
-### Football stadiums
+### Football stadiums 🏟️
 
 | method | path                                                                                             | required login | description                                                                                                                                 |
 | :----: | ------------------------------------------------------------------------------------------------ | :------------: | ------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -88,7 +88,7 @@ There are also admin users, that have the power to modify every aspect of the se
 |  PUT   | /footballStadium<code>/:id</code>                                                                |       ✔️       | updates a football stadium with provided information                                                                                        |
 | DELETE | /footballStadium<code>/:id</code>                                                                |       ✔️       | deletes a football stadium with the specified id                                                                                            |
 
-### Football standings
+### Football standings 🏆
 
 | method | path                                                                | required login | description                                                          |
 | :----: | ------------------------------------------------------------------- | :------------: | -------------------------------------------------------------------- |
@@ -101,7 +101,7 @@ There are also admin users, that have the power to modify every aspect of the se
 |  PUT   | /footballStandings<code>/:id</code>                                 |       ✔️       | updates a football standing with provided information                |
 | DELETE | /footballStandings<code>/:id</code>                                 |       ✔️       | deletes a football standing with the specified id                    |
 
-### Football teams
+### Football teams 👕
 
 | method | path                                               | required login | description                                        |
 | :----: | -------------------------------------------------- | :------------: | -------------------------------------------------- |
@@ -114,7 +114,7 @@ There are also admin users, that have the power to modify every aspect of the se
 |  PUT   | /footballTeams<code>/:id</code>                    |       ✔️       | updates a football team with provided information  |
 | DELETE | /footballTeams<code>/:id</code>                    |       ✔️       | deletes a football team with the specified id      |
 
-### Events
+### Events 📃
 
 | method | path                                                               | required login | description                                                                       |
 | :----: | ------------------------------------------------------------------ | :------------: | --------------------------------------------------------------------------------- |
@@ -130,7 +130,7 @@ There are also admin users, that have the power to modify every aspect of the se
 |  PUT   | /events<code>/:id</code>                                           |       ✔️       | updates an event with provided information                                        |
 | DELETE | /events<code>/:id</code>                                           |       ✔️       | deletes an event with the specified id                                            |
 
-### Users
+### Users 👤
 
 | method | path                               | required login | description                                      |
 | :----: | ---------------------------------- | :------------: | ------------------------------------------------ |
@@ -142,7 +142,7 @@ There are also admin users, that have the power to modify every aspect of the se
 |  PUT   | /users<code>/update/:id</code>     |       ✔️       | updates a user with provided information         |
 | DELETE | /users<code>/:id</code>            |       ✔️       | deletes a user with the specified id             |
 
-### Admins
+### Admins 👷
 
 | method | path                            | required login | required admin | description                                                                      |
 | :----: | ------------------------------- | :------------: | :------------: | -------------------------------------------------------------------------------- |
