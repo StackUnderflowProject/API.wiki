@@ -82,7 +82,7 @@ for handball endpoints checkout the document page https://github.com/StackUnderf
 
 ### Admins 👷
 
-for admin endpoints checkout the document page https://github.com/StackUnderflowProject/API/wiki/Admins-Enpoints
+for admin endpoints checkout the document page https://github.com/StackUnderflowProject/API/wiki/Admins-Endpoints
 
 ---
 
