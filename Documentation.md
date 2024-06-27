@@ -58,33 +58,13 @@ There are also admin users, that have the power to modify every aspect of the se
 
 ### Events 📃
 
-| method | path                                                               | required login | description                                                                       |
-| :----: | ------------------------------------------------------------------ | :------------: | --------------------------------------------------------------------------------- |
-|  GET   | /events<code>/</code>                                              |       ✖️       | returns all of the events matches                                                 |
-|  GET   | /events<code>/follow/:eventId</code>                               |       ✖️       | sets the following of the event in a toggle like fashion                          |
-|  GET   | /events<code>/upcoming</code>                                      |       ✖️       | returns events that didn't happen yet                                             |
-|  GET   | /events<code>/filterByHost/:hostId</code>                          |       ✖️       | returns events that are hosted by specified user (host)                           |
-|  GET   | /events<code>/filterByLocation/:longitude/:latitude/:radius</code> |       ✖️       | returns events that in radious of the point with specified longitude and latitude |
-|  GET   | /events<code>/filterByActivity/:activityName</code>                |       ✖️       | returns events with specified activity                                            |
-|  GET   | /events<code>/filterByDate</code>                                  |       ✖️       | returns events that have specified date                                           |
-|  GET   | /events<code>/:id</code>                                           |       ✖️       | returns an event by specified id                                                  |
-|  POST  | /events<code>/</code>                                              |       ✔️       | creates a new event match                                                         |
-|  PUT   | /events<code>/:id</code>                                           |       ✔️       | updates an event with provided information                                        |
-| DELETE | /events<code>/:id</code>                                           |       ✔️       | deletes an event with the specified id                                            |
+for events endpoints checkout the document page https://github.com/StackUnderflowProject/API/wiki/Events-Enpoints
 
 ---
 
 ### Users 👤
 
-| method | path                               | required login | description                                      |
-| :----: | ---------------------------------- | :------------: | ------------------------------------------------ |
-|  GET   | /users<code>/</code>               |       ✖️       | returns all of the users                         |
-|  GET   | /users<code>/show/:id</code>       |       ✖️       | returns a user with specified id                 |
-|  POST  | /users<code>/register</code>       |       ✖️       | creates a new user with provided information     |
-|  POST  | /users<code>/login</code>          |       ✖️       | logs in the user and returns user with jwt token |
-|  PUT   | /users<code>/profilePicture</code> |       ✔️       | sets the profile picture of the user             |
-|  PUT   | /users<code>/update/:id</code>     |       ✔️       | updates a user with provided information         |
-| DELETE | /users<code>/:id</code>            |       ✔️       | deletes a user with the specified id             |
+for user endpoints checkout the document page https://github.com/StackUnderflowProject/API/wiki/Users-Enpoints
 
 ---
 
@@ -102,14 +82,7 @@ for handball endpoints checkout the document page https://github.com/StackUnderf
 
 ### Admins 👷
 
-| method | path                            | required login | required admin | description                                                                      |
-| :----: | ------------------------------- | :------------: | :------------: | -------------------------------------------------------------------------------- |
-|  GET   | /admins<code>/</code>           |       ✖️       |       ✔️       | returns all of the ids of users that are admins                                  |
-|  GET   | /admins<code>/isAdmin</code>    |       ✖️       |       ✖️       | checks if the currently logged user is admin                                     |
-|  POST  | /admins<code>/add/:id</code>    |       ✖️       |       ✔️       | adds a user specified by id to admins                                            |
-|  GET   | /admins<code>/openGates</code>  |       ✖️       |       ✔️       | opens admin gates, when gates are opened every new user that registers is admin  |
-|  GET   | /admins<code>/closeGates</code> |       ✔️       |       ✔️       | closes admin gates, when gates are opened every new user that registers is admin |
-| DELETE | /admins<code>/remove/:id</code> |       ✔️       |       ✔️       | deletes a user with the specified id from admin list                             |
+for admin endpoints checkout the document page https://github.com/StackUnderflowProject/API/wiki/Admins-Enpoints
 
 ---
 
