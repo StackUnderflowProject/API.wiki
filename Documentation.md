@@ -97,6 +97,7 @@ for football endpoints checkout the document page https://github.com/StackUnderf
 ### Handball 🤾
 
 for handball endpoints checkout the document page https://github.com/StackUnderflowProject/API/wiki/Handball-Enpoints
+
 ---
 
 ### Admins 👷
