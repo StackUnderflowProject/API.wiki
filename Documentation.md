@@ -56,6 +56,8 @@ There are also admin users, that have the power to modify every aspect of the se
 
 ## Endpoints 🚀
 
+### Football matches
+
 | method | path                                                                        | required login | description                                                                                             |
 | :----: | --------------------------------------------------------------------------- | :------------: | ------------------------------------------------------------------------------------------------------- |
 |  GET   | /footballMatches<code>/</code>                                              |       ✖️       | returns all of the football matches                                                                     |
@@ -71,6 +73,85 @@ There are also admin users, that have the power to modify every aspect of the se
 |  POST  | /footballMatches<code>/</code>                                              |       ✔️       | creates a new football match                                                                            |
 |  PUT   | /footballMatches<code>/:id</code>                                           |       ✔️       | updates a football match with provided information                                                      |
 | DELETE | /footballMatches<code>/:id</code>                                           |       ✔️       | deletes a football match with the specified id                                                          |
+
+### Football stadiums
+
+| method | path                                                                                         | required login | description                                                                                                                                 |
+| :----: | -------------------------------------------------------------------------------------------- | :------------: | ------------------------------------------------------------------------------------------------------------------------------------------- |
+|  GET   | /footballStadium<code>/</code>                                                               |       ✖️       | returns all of the football stadiums                                                                                                        |
+|  GET   | /footballMatches<code>/filterBySeasonAndLocation/:season/:longitude/:latitude/:radius</code> |       ✖️       | returns footballs stadiums that are in the specifed season and aswell in radious distance from the point provided by longitude and latitude |
+|  GET   | /footballMatches<code>/filterByLocation/:longitude/:latitude/:radius</code>                  |       ✖️       | returns footballs stadiums that are in radious distance from the point provided by longitude and latitude                                   |
+|  GET   | /footballMatches<code>/filterBySeason/:season</code>                                         |       ✖️       | returns football stadiums that were being in use for matches in specified season                                                            |
+|  GET   | /footballMatches<code>/getByTeam/:id</code>                                                  |       ✖️       | returns football stadiums that belongs to specified team                                                                                    |
+|  GET   | /footballMatches<code>/:id</code>                                                            |       ✖️       | returns a football stadium by specified id                                                                                                  |
+|  POST  | /footballMatches<code>/</code>                                                               |       ✔️       | creates a new football stadium match                                                                                                        |
+|  PUT   | /footballMatches<code>/:id</code>                                                            |       ✔️       | updates a football stadium with provided information                                                                                        |
+| DELETE | /footballMatches<code>/:id</code>                                                            |       ✔️       | deletes a football stadium with the specified id                                                                                            |
+
+### Football standings
+
+| method | path                                                                | required login | description                                                          |
+| :----: | ------------------------------------------------------------------- | :------------: | -------------------------------------------------------------------- |
+|  GET   | /footballStandings<code>/</code>                                    |       ✖️       | returns all of the football standings through seasons                |
+|  GET   | /footballStandings<code>/filterBySeasonAndTeam/:season/:team</code> |       ✖️       | returns football standings for specified season and team             |
+|  GET   | /footballStandings<code>/filterByTeamName/:teamName</code>          |       ✖️       | returns football standings for a specified team name through seasons |
+|  GET   | /footballStandings<code>/filterByTeam/:team</code>                  |       ✖️       | returns football standings for a specified team id through seasons   |
+|  GET   | /footballStandings<code>/:id</code>                                 |       ✖️       | returns a football standing by specified id                          |
+|  POST  | /footballStandings<code>/</code>                                    |       ✔️       | creates a new football standing match                                |
+|  PUT   | /footballStandings<code>/:id</code>                                 |       ✔️       | updates a football standing with provided information                |
+| DELETE | /footballStandings<code>/:id</code>                                 |       ✔️       | deletes a football standing with the specified id                    |
+
+### Football teams
+
+| method | path                                               | required login | description                                        |
+| :----: | -------------------------------------------------- | :------------: | -------------------------------------------------- |
+|  GET   | /footballTeams<code>/</code>                       |       ✖️       | returns all of the football teams through seasons  |
+|  GET   | /footballTeams<code>/name</code>                   |       ✖️       | returns football teams names                       |
+|  GET   | /footballTeams<code>/name/:season</code>           |       ✖️       | returns football teams names in a specified season |
+|  GET   | /footballTeams<code>/filterBySeason/:season</code> |       ✖️       | returns football teams for a specified specified   |
+|  GET   | /footballTeams<code>/:id</code>                    |       ✖️       | returns a football team by specified id            |
+|  POST  | /footballTeams<code>/</code>                       |       ✔️       | creates a new football team match                  |
+|  PUT   | /footballTeams<code>/:id</code>                    |       ✔️       | updates a football team with provided information  |
+| DELETE | /footballTeams<code>/:id</code>                    |       ✔️       | deletes a football team with the specified id      |
+
+### Events
+
+| method | path                                                               | required login | description                                                                       |
+| :----: | ------------------------------------------------------------------ | :------------: | --------------------------------------------------------------------------------- |
+|  GET   | /events<code>/</code>                                              |       ✖️       | returns all of the events matches                                                 |
+|  GET   | /events<code>/follow/:eventId</code>                               |       ✖️       | sets the following of the event in a toggle like fashion                          |
+|  GET   | /events<code>/upcoming</code>                                      |       ✖️       | returns events that didn't happen yet                                             |
+|  GET   | /events<code>/filterByHost/:hostId</code>                          |       ✖️       | returns events that are hosted by specified user (host)                           |
+|  GET   | /events<code>/filterByLocation/:longitude/:latitude/:radius</code> |       ✖️       | returns events that in radious of the point with specified longitude and latitude |
+|  GET   | /events<code>/filterByActivity/:activityName</code>                |       ✖️       | returns events with specified activity                                            |
+|  GET   | /events<code>/filterByDate</code>                                  |       ✖️       | returns events that have specified date                                           |
+|  GET   | /events<code>/:id</code>                                           |       ✖️       | returns an event by specified id                                                  |
+|  POST  | /events<code>/</code>                                              |       ✔️       | creates a new event match                                                         |
+|  PUT   | /events<code>/:id</code>                                           |       ✔️       | updates an event with provided information                                        |
+| DELETE | /events<code>/:id</code>                                           |       ✔️       | deletes an event with the specified id                                            |
+
+### Users
+
+| method | path                               | required login | description                                      |
+| :----: | ---------------------------------- | :------------: | ------------------------------------------------ |
+|  GET   | /users<code>/</code>               |       ✖️       | returns all of the users                         |
+|  GET   | /users<code>/show/:id</code>       |       ✖️       | returns a user with specified id                 |
+|  POST  | /users<code>/register</code>       |       ✖️       | creates a new user with provided information     |
+|  POST  | /users<code>/login</code>          |       ✖️       | logs in the user and returns user with jwt token |
+|  PUT   | /users<code>/profilePicture</code> |       ✔️       | sets the profile picture of the user             |
+|  PUT   | /users<code>/update/:id</code>     |       ✔️       | updates a user with provided information         |
+| DELETE | /users<code>/:id</code>            |       ✔️       | deletes a user with the specified id             |
+
+### Admins
+
+| method | path                            | required login | required admin | description                                                                      |
+| :----: | ------------------------------- | :------------: | :------------: | -------------------------------------------------------------------------------- |
+|  GET   | /admins<code>/</code>           |       ✖️       |       ✔️       | returns all of the ids of users that are admins                                  |
+|  GET   | /admins<code>/isAdmin</code>    |       ✖️       |       ✖️       | checks if the currently logged user is admin                                     |
+|  POST  | /admins<code>/add/:id</code>    |       ✖️       |       ✔️       | adds a user specified by id to admins                                            |
+|  GET   | /admins<code>/openGates</code>  |       ✖️       |       ✔️       | opens admin gates, when gates are opened every new user that registers is admin  |
+|  GET   | /admins<code>/closeGates</code> |       ✔️       |       ✔️       | closes admin gates, when gates are opened every new user that registers is admin |
+| DELETE | /admins<code>/remove/:id</code> |       ✔️       |       ✔️       | deletes a user with the specified id from admin list                             |
 
 ---
 
