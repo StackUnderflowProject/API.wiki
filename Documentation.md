@@ -89,12 +89,14 @@ There are also admin users, that have the power to modify every aspect of the se
 ---
 
 ### Football ⚽
-for football endpoints checkout the document page 
+
+for football endpoints checkout the document page https://github.com/StackUnderflowProject/API/wiki/Football-Enpoints
 
 --- 
 
 ### Handball 🤾
-for handball endpoints checkout the document page 
+
+for handball endpoints checkout the document page https://github.com/StackUnderflowProject/API/wiki/Handball-Enpoints
 ---
 
 ### Admins 👷
