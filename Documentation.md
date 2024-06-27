@@ -58,25 +58,25 @@ There are also admin users, that have the power to modify every aspect of the se
 
 ### Events 📃
 
-for events endpoints checkout the document page https://github.com/StackUnderflowProject/API/wiki/Events-Enpoints
+for events endpoints checkout the document page https://github.com/StackUnderflowProject/API/wiki/Events-Endpoints
 
 ---
 
 ### Users 👤
 
-for user endpoints checkout the document page https://github.com/StackUnderflowProject/API/wiki/Users-Enpoints
+for user endpoints checkout the document page https://github.com/StackUnderflowProject/API/wiki/Users-Endpoints
 
 ---
 
 ### Football ⚽
 
-for football endpoints checkout the document page https://github.com/StackUnderflowProject/API/wiki/Football-Enpoints
+for football endpoints checkout the document page https://github.com/StackUnderflowProject/API/wiki/Football-Endpoints
 
 --- 
 
 ### Handball 🤾
 
-for handball endpoints checkout the document page https://github.com/StackUnderflowProject/API/wiki/Handball-Enpoints
+for handball endpoints checkout the document page https://github.com/StackUnderflowProject/API/wiki/Handball-Endpoints
 
 ---
 
