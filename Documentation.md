@@ -1,6 +1,6 @@
  # API 🌐
 
-This project is an api for server that manipulates MongoDb database that stores football, handball and user data.
+This project is an API for server that manipulates a MongoDB database that stores football, handball and user data.
 
 ## Getting started 📋
 
